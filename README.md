@@ -33,6 +33,29 @@ Averages per week over the last 12 full weeks. Lines exclude lockfiles and gener
 
 **Category mix (share of merged PRs):** Fix 32%, Feature 29%, Docs 20%, Tests 14%, Chore/Refactor 2%, Dependencies 1%, CI/Build 1%, Security 0%
 
+## Week by week
+
+Weeks start Monday (ET). Net lines include merged PRs and direct pushes, and exclude lockfiles, generated files and develop-to-main promotion PRs.
+
+| Week of | PRs merged | Net lines | KJR System PRs | KJR System net lines | The Modern PMO PRs | The Modern PMO net lines |
+|---|---:|---:|---:|---:|---:|---:|
+| Sep 28 | 2 | +54,988 | 2 | +54,988 | 0 | 0 |
+| Oct 5 | 12 | +6,888 | 12 | +6,888 | 0 | 0 |
+| Oct 12 | 51 | +6,192 | 51 | +6,192 | 0 | 0 |
+| Oct 19 | 26 | +3,591 | 26 | +3,591 | 0 | 0 |
+| Oct 26 | 40 | +13,159 | 40 | +13,159 | 0 | 0 |
+| Nov 2 | 40 | +7,047 | 40 | +7,047 | 0 | 0 |
+| Nov 9 | 27 | +9,056 | 27 | +9,056 | 0 | 0 |
+| Nov 16 | 20 | +5,603 | 20 | +5,603 | 0 | 0 |
+| Nov 23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Nov 30 | 0 | +29,530 | 0 | +24,974 | 0 | +4,556 |
+| Dec 7 | 33 | +37,596 | 12 | +22,314 | 21 | +15,282 |
+| Dec 14 | 73 | +43,374 | 66 | +40,543 | 7 | +2,831 |
+| Dec 21 (so far) | 63 | +44,410 | 61 | +43,673 | 2 | +737 |
+| **Monthly average** | **117.0** | **+78,370** | **106.9** | **+70,184** | **10.1** | **+8,186** |
+
+<sub>Monthly average = average per full week over the 12 full weeks × 52/12. The current partial week is not included.</sub>
+
 ## Scores against suggested targets
 
 | Measure | KJR System | The Modern PMO |

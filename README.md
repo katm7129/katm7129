@@ -19,6 +19,8 @@ flowchart LR
 
 The system is built to stay focused. Pull requests are small and scoped. A fix loop stops after two passes and comes back to me. Every grade and approval names the exact commit it covers, and each grade card stays in the PR as the review record. PRs are kept to about 400 changed lines so they can be graded well. When the same problem shows up twice, it becomes an automated check. Security comes first: both products are being prepared for OWASP ASVS Level 2, the basis of a CASA Tier 2 assessment. Agents default to cheaper models, and the process is designed to keep usage low.
 
+I grade my own work as a developer every week, by the same standard I use for the agents. My role is the engineering lead: I set the direction and the quality bar, and I make the production call. The agents write the code. So the grade measures the engineering process, not how many lines I typed. Each week is graded on four things the repos show. First, did changes go through pull requests instead of straight to main? Second, did PRs stay at 400 changed lines or fewer? Third, did PRs include tests? Fourth, was output steady, with no reverts? More code never raises the grade. Large PRs lower it. Since October most weeks have earned an A or A−. Test coverage in December reached 94–100% of PRs, with no reverts. The weak spot has been PR size, which grew as the products got bigger. The Architect grade card and the 400-line cap are my fix for that.
+
 ## Weekly code work
 
 Averages per week over the last 12 full weeks. Lines exclude lockfiles and generated snapshot files.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="140" viewBox="0 0 520 140" role="img" aria-label="Merged pull requests per week">
+<rect width="520" height="140" fill="#ffffff"/>
+<rect x="27.0" y="113.5" width="30.3" height="2.5" fill="#1f7a3a"/>
+<rect x="27.0" y="113.5" width="30.3" height="0.0" fill="#1f3a68"/>
+<text x="42.2" y="132" font-size="9" text-anchor="middle" fill="#57606a" font-family="sans-serif">Sep 28</text>
+<rect x="63.3" y="100.9" width="30.3" height="15.1" fill="#1f7a3a"/>
+<rect x="63.3" y="100.9" width="30.3" height="0.0" fill="#1f3a68"/>
+<rect x="99.6" y="51.7" width="30.3" height="64.3" fill="#1f7a3a"/>
+<rect x="99.6" y="51.7" width="30.3" height="0.0" fill="#1f3a68"/>
+<text x="114.8" y="132" font-size="9" text-anchor="middle" fill="#57606a" font-family="sans-serif">Oct 12</text>
+<rect x="135.9" y="83.2" width="30.3" height="32.8" fill="#1f7a3a"/>
+<rect x="135.9" y="83.2" width="30.3" height="0.0" fill="#1f3a68"/>
+<rect x="172.2" y="65.6" width="30.3" height="50.4" fill="#1f7a3a"/>
+<rect x="172.2" y="65.6" width="30.3" height="0.0" fill="#1f3a68"/>
+<text x="187.4" y="132" font-size="9" text-anchor="middle" fill="#57606a" font-family="sans-serif">Oct 26</text>
+<rect x="208.5" y="65.6" width="30.3" height="50.4" fill="#1f7a3a"/>
+<rect x="208.5" y="65.6" width="30.3" height="0.0" fill="#1f3a68"/>
+<rect x="244.8" y="82.0" width="30.3" height="34.0" fill="#1f7a3a"/>
+<rect x="244.8" y="82.0" width="30.3" height="0.0" fill="#1f3a68"/>
+<text x="260.0" y="132" font-size="9" text-anchor="middle" fill="#57606a" font-family="sans-serif">Nov 9</text>
+<rect x="281.2" y="90.8" width="30.3" height="25.2" fill="#1f7a3a"/>
+<rect x="281.2" y="90.8" width="30.3" height="0.0" fill="#1f3a68"/>
+<rect x="317.5" y="116.0" width="30.3" height="0.0" fill="#1f7a3a"/>
+<rect x="317.5" y="116.0" width="30.3" height="0.0" fill="#1f3a68"/>
+<text x="332.6" y="132" font-size="9" text-anchor="middle" fill="#57606a" font-family="sans-serif">Nov 23</text>
+<rect x="353.8" y="116.0" width="30.3" height="0.0" fill="#1f7a3a"/>
+<rect x="353.8" y="116.0" width="30.3" height="0.0" fill="#1f3a68"/>
+<rect x="390.1" y="100.9" width="30.3" height="15.1" fill="#1f7a3a"/>
+<rect x="390.1" y="74.4" width="30.3" height="26.5" fill="#1f3a68"/>
+<text x="405.2" y="132" font-size="9" text-anchor="middle" fill="#57606a" font-family="sans-serif">Dec 7</text>
+<rect x="426.4" y="32.8" width="30.3" height="83.2" fill="#1f7a3a"/>
+<rect x="426.4" y="24.0" width="30.3" height="8.8" fill="#1f3a68"/>
+<rect x="462.7" y="39.1" width="30.3" height="76.9" fill="#1f7a3a"/>
+<rect x="462.7" y="36.6" width="30.3" height="2.5" fill="#1f3a68"/>
+<text x="477.8" y="132" font-size="9" text-anchor="middle" fill="#57606a" font-family="sans-serif">Dec 21</text>
+<text x="24" y="14" font-size="10" fill="#1f7a3a" font-family="sans-serif">KJR System</text>
+<text x="99" y="14" font-size="10" fill="#1f3a68" font-family="sans-serif">The Modern PMO</text>
+</svg>

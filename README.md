@@ -27,13 +27,13 @@ Averages per week over the last 12 full weeks. Lines exclude lockfiles and gener
 
 | | PRs merged / week | Net lines / week |
 |---|---:|---:|
-| KJR System | 24.7 | 9,136 |
-| The Modern PMO | 2.3 | 1,279 |
-| Both | 27.0 | 10,415 |
+| KJR System | 31.6 | 12,428 |
+| The Modern PMO | 2.5 | 1,340 |
+| Both | 34.1 | 13,768 |
 
 ![Weekly merged PRs](./profile-chart.svg)
 
-**Category mix (share of merged PRs):** Fix 32%, Feature 29%, Docs 20%, Tests 14%, Chore/Refactor 2%, Dependencies 1%, CI/Build 1%, Security 0%
+**Category mix (share of merged PRs):** Feature 30%, Fix 27%, Tests 21%, Docs 16%, Dependencies 2%, Chore/Refactor 2%, Security 2%, CI/Build 1%
 
 ## Week by week
 
@@ -53,10 +53,11 @@ Weeks start Monday (ET). Net lines include merged PRs and direct pushes, and exc
 | Nov 30 | 0 | +29,530 | 0 | +24,974 | 0 | +4,556 |
 | Dec 7 | 33 | +37,596 | 12 | +22,314 | 21 | +15,282 |
 | Dec 14 | 73 | +43,374 | 66 | +40,543 | 7 | +2,831 |
-| Dec 21 (so far) | 63 | +44,410 | 61 | +43,673 | 2 | +737 |
-| **Monthly average** | **117.0** | **+78,370** | **106.9** | **+70,184** | **10.1** | **+8,186** |
+| Dec 21 | 87 | +52,281 | 85 | +51,544 | 2 | +737 |
+| Dec 28 (so far) | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Monthly average** | **137.0** | **+89,768** | **127.0** | **+81,966** | **10.0** | **+7,802** |
 
-<sub>Monthly average = average per full week over the 12 full weeks × 52/12. The current partial week is not included.</sub>
+<sub>Monthly average = average per full week over the 13 full weeks × 52/12. The current partial week is not included.</sub>
 
 ## Scores against suggested targets
 
@@ -71,4 +72,4 @@ Weeks start Monday (ET). Net lines include merged PRs and direct pushes, and exc
 | Test share | ![Test share](https://img.shields.io/badge/Test%20share-on%20target-2ea44f) | ![Test share](https://img.shields.io/badge/Test%20share-on%20target-2ea44f) |
 | Rework | ![Rework](https://img.shields.io/badge/Rework-on%20target-2ea44f) | ![Rework](https://img.shields.io/badge/Rework-on%20target-2ea44f) |
 
-_Last updated: December 26, 2026_
+_Last updated: December 30, 2026_
